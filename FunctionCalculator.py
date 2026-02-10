@@ -50,7 +50,7 @@ while True:
                 b = math.degrees(math.asin(a))
                 print(round(b, 2))
 
-            if choice == '2': #Law of Cosines
+            elif choice == '2': #Law of Cosines
                 a = float(input("Enter 1st side: "))
                 b = float(input("Enter 2nd side: "))
                 c = float(input("Enter 3rd side: "))
@@ -68,7 +68,7 @@ while True:
                 print(round(angB, 2))
                 print(round(angC, 2))
 
-            if choice == '3': #Triangle Angle Finder Using Side Lengths
+            elif choice == '3': #Triangle Angle Finder Using Side Lengths
                 opposite = float(input("Enter value for opposite side length: "))
                 adjacent = float(input("Enter value for adjacent side length: "))
                 hypotenuse = float(input("Enter value for hypotenuse side length: "))
@@ -81,13 +81,13 @@ while True:
                       ", 90 - Sin: ", round(degree_angle_adjacent, 2), ", Right angle: ",
                       round(degree_angle_hypotenuse, 2))
 
-            if choice == '4': #Logarithm
+            elif choice == '4': #Logarithm
                 x = float(input("Enter value for x: "))
                 base = float(input("enter value for base: "))
                 result = math.log(x, base)
                 print("The logarithm of ", x, "with base", base, "is", round(result, 2))
 
-            if choice == '5': #Derivatives
+            elif choice == '5': #Derivatives
                 x_1 = symbols('x')
                 function = input("Enter function in terms of x: ")
                 derivative = diff(function, x_1)
@@ -102,7 +102,7 @@ while True:
                 plt.fill_between(x, f(x), f_prime(x), where=[(x > 0) and (x < 4) for x in x])
                 plt.show()
 
-            if choice == '6': #Integrals
+            elif choice == '6': #Integrals
                 def f(x):  # using x^2
                     return x ** 2
 
@@ -118,14 +118,14 @@ while True:
                 plt.fill_between(x, f(x), g(x), where=[(x > 0) and (x < 4) for x in x])
                 plt.show()
 
-            if choice == '7': #Factorial
+            elif choice == '7': #Factorial
                 num = int(input("Enter factorial base number: "))
                 factorial = 1
                 for i in range(1, num + 1):
                     factorial *= i
                 print("Factorial:", factorial)
 
-            if choice == '8': #Ellipse
+            elif choice == '8': #Ellipse
                 a = float(input("Enter semi major axis: "))
                 b = float(input("Enter semi minor axis: "))
 
@@ -135,7 +135,7 @@ while True:
                 print("Area of ellipse: ", round(Area_of_Ellipse, 2))
                 print("Perimeter of ellipse: ", round(Perimeter, 2))
 
-            if choice == '9': #Square
+            elif choice == '9': #Square
                 side_length = float(input("Enter side length: "))
 
                 Area_of_Square = side_length ** 2
@@ -144,7 +144,7 @@ while True:
                 print("Area of square: ", round(Area_of_Square, 2))
                 print("Perimeter of square: ", round(Perimeter, 2))
 
-            if choice == '10': #Triangle
+            elif choice == '10': #Triangle
                 base = float(input("Enter base: "))
                 height = float(input("Enter height: "))
 
@@ -152,7 +152,7 @@ while True:
 
                 print("Area of Triangle", round(Area_of_Triangle, 2))
 
-            if choice == '11': #Circle
+            elif choice == '11': #Circle
                 diameter = float(input("Enter diameter: "))
                 radius = diameter * 0.5
 
@@ -162,13 +162,13 @@ while True:
                 print("Circumference", round(Circumference, 2))
                 print("Area of Circle", round(Area_of_Circle, 2))
 
-            if choice == '12': #Cube
+            elif choice == '12': #Cube
                 side_length = float(input("Enter side length: "))
                 Volume_of_Cube = side_length ** 3
 
                 print("Volume of cube: ", round(Volume_of_Cube, 2))
 
-            if choice == '13': #Pyramid
+            elif choice == '13': #Pyramid
                 base = float(input("Enter base: "))
                 height = float(input("Enter height: "))
 
@@ -176,7 +176,7 @@ while True:
 
                 print("Volume of pyramid: ", round(Volume_of_Pyramid, 2))
 
-            if choice == '14': #Sphere
+            elif choice == '14': #Sphere
                 diameter = float(input("Enter diameter: "))
                 radius = diameter * 0.5
 
@@ -184,7 +184,7 @@ while True:
 
                 print("Volume of sphere: ", round(Volume_of_Sphere, 2))
 
-            if choice == '15': #Torus (Donut)
+            elif choice == '15': #Torus (Donut)
                 R = float(input("Enter radius length for inner circle: "))
                 r = float(input("Enter radius length for outer circle: "))
 
@@ -194,7 +194,7 @@ while True:
                 print("Volume of torus: ", round(Volume_of_Torus, 2))
                 print("Surface area of torus: ", round(Surface_Area, 2))
 
-            if choice == '16': #Cylinder
+            elif choice == '16': #Cylinder
                 r = float(input("Enter radius length for ends: "))
                 h = float(input("Enter height length: "))
 
@@ -205,7 +205,7 @@ while True:
                 print("Volume of cylinder: ", round(Volume_of_Cylinder, 2))
                 print("Surface area of cylinder: ", round(Surface_Area, 2))
 
-            if choice == '17': #Cone
+            elif choice == '17': #Cone
                 r = float(input("Enter radius length for base: "))
                 h = float(input("Enter height length: "))
 
@@ -213,7 +213,7 @@ while True:
 
                 print("Volume of cone: ", round(Volume_of_Cone, 2))
 
-            if choice == '18': #Frustrum (Cylinder with 2 different diameters)
+            elif choice == '18': #Frustrum (Cylinder with 2 different diameters)
                 R = float(input("Enter radius length for bigger end: "))
                 r = float(input("Enter radius length for smaller end: "))
                 h = float(input("Enter height length: "))
@@ -226,7 +226,7 @@ while True:
                 print("Volume of frustrum: ", round(Volume_of_Frustrum, 2))
                 print("Surface area of frustrum: ", round(Surface_Area, 2))
 
-            if choice == '19': #2x2 Determinant Matrix
+            elif choice == '19': #2x2 Determinant Matrix
                 num_1 = float(input("Enter first matrix number: "))
                 num_2 = float(input("Enter second matrix number: "))
                 num_3 = float(input("Enter third matrix number: "))
@@ -247,7 +247,7 @@ while True:
                 print("Determinant:", determinant_1, determinant_2)
                 print("            ", determinant_3, determinant_4)
 
-            if choice == '20': #3x3 Determinant Matrix
+            elif choice == '20': #3x3 Determinant Matrix
                 num_1 = float(input("Enter 1st matrix number: "))
                 num_2 = float(input("Enter 2nd matrix number: "))
                 num_3 = float(input("Enter 3rd matrix number: "))
@@ -286,7 +286,7 @@ while True:
                 print("            ", determinant_4, determinant_5, determinant_6)
                 print("            ", determinant_7, determinant_8, determinant_9)
 
-            if choice == '21': #Differential Equations
+            elif choice == '21': #Differential Equations
                 def model(y, t, k):
                     dydt = -k * y
                     return dydt
@@ -304,7 +304,7 @@ while True:
                 plt.grid(True)
                 plt.show()
 
-            if choice == '22': #3D Function Graphing
+            elif choice == '22': #3D Function Graphing
                 X = np.linspace(-5, 5, 100)
                 Y = np.linspace(-5, 5, 100)
                 X, Y = np.meshgrid(X, Y)
@@ -315,7 +315,7 @@ while True:
                 ax.plot_surface(X, Y, Z, cmap='viridis')
                 plt.show()
 
-            if choice == '23': #Kinematics Displacement: Only Initial Velocity Kniown
+            elif choice == '23': #Kinematics Displacement: Only Initial Velocity Kniown
                 velocity_initial = float(input("Enter initial velocity: "))
                 time = float(input("Enter time: "))
                 acceleration = float(input("Enter acceleration: "))
@@ -324,7 +324,7 @@ while True:
 
                 print("Displacement: ", round(displacement, 2))
 
-            if choice == '24':  #Kinematics Displacement: Initial And Final Velocity Are Known
+            elif choice == '24':  #Kinematics Displacement: Initial And Final Velocity Are Known
                 velocity_initial = float(input("Enter initial velocity: "))
                 velocity_final = float(input("Enter final velocity: "))
                 time = float(input("Enter time: "))
@@ -333,7 +333,7 @@ while True:
 
                 print("Displacement: ", round(displacement, 2))
 
-            if choice == '25': #Kinematics Final Velocity
+            elif choice == '25': #Kinematics Final Velocity
                 velocity_initial = float(input("Enter initial velocity: "))
                 acceleration = float(input("Enter acceleration: "))
                 time = float(input("Enter time: "))
